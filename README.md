@@ -50,6 +50,8 @@ No external libraries are required — both sketches use only the built-in `Wire
 
 ## Wiring
 
+![Wiring diagram showing an Arduino Uno connected to an I2C OLED display via SDA on A4, SCL on A5, VCC on 5V, and GND on GND](https://github.com/user-attachments/assets/5baca7f8-0e4e-4133-af54-1a7414eb57ed)
+
 | I2C Signal | Arduino Uno / Nano | Arduino Mega | ESP32   |
 |------------|-------------------|-------------|---------|
 | SDA        | A4                | Pin 20      | GPIO21  |
